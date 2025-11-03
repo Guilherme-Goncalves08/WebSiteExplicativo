@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./jsPg.css">
+    <title>Website explicativo</title>
+</head>
+
+<body>
+    <header>
+        <h1>Website explicativo</h1>
+        <a href="../index.html">Voltar</a>
+    </header>
+    <main>
+        <section>
+            <div>
+                <h2>JavaScript</h2>
+                <h4>O JavaScript é uma linguagem de programação leve, interpretada e de alto nível.
+                    Seu principal papel é tornar as páginas HTML estáticas e estilizadas
+                    em interfaces dinâmicas e interativas.
+                </h4>
+            </div>
+        </section>
+        <section>
+            <h2>Conceito</h2>
+            <div>
+                <h3>Dinamismo</h3>
+                <h4>Permite que o conteúdo e a aparência de uma página mudem em tempo real sem precisar recarregar
+                    (ex: um formulário que valida dados, uma galeria de imagens,
+                    ou um menu que se expande ao clicar).</h4>
+            </div>
+            <div>
+                <h3>Lado do Cliente</h3>
+                <h4>Tradicionalmente, o JS roda diretamente no navegador do usuário,
+                    não no servidor, o que torna a execução muito rápida.</h4>
+            </div>
+            <div>
+                <h3>Orientação a Objetos</h3>
+                <h4>Embora tenha uma natureza híbrida, o JS é fortemente baseado em objetos,
+                    permitindo a organização e reutilização de código de forma eficiente.</h4>
+            </div>
+        </section>
+        <section>
+            <h2>Fundamentos da Sintaxe JS</h2>
+            <div>
+                <h3>Variáveis</h3>
+                <ul>let nome = "Alice"; const idade = 30; </ul>
+                <ul>Tipos de Dados: String (texto), Number (números),
+                    Boolean (true ou false), Object (objetos), Array (listas), etc.</ul>
+                <ul>Funções function saudacao() { /* código aqui */ }</ul>
+                <ul>Condicionais if (idade >= 18) { /* faça algo */ } else { /* faça outra coisa */ }</ul>
+
+            </div>
+        </section>
+        <section>
+            <h2>A Ponte Mágica: JavaScript e o DOM</h2>
+            <div>
+                <h3>DOM (Modelo de Objeto de Documento)</h3>
+                <h4>É uma representação estruturada em árvore da sua página HTML.
+                    O navegador transforma cada elemento HTML (&lt;h1>, &lt;p>, &lt;div>)
+                    em um Objeto que o JavaScript pode acessar e manipular.</h4>
+                <h3>Seleção de Elementos</h3>
+                <h4>
+                    O JS usa métodos para "mirar" nos objetos do DOM (os elementos HTML).
+                </h4>
+                <h3>Manipulação do DOM</h3>
+                <h4>Permite ao JS adicionar, remover, modificar
+                    ou alterar o conteúdo e os atributos dos elementos HTML.</h4>
+            </div>
+
+            <div id="exemplo">
+                <h2>Exemplo de Manipulação</h2>
+                <button onclick="alerta()">botão js</button>
+                <script type="text/javascript">
+                    function alerta() {
+                        alert("Vai flamengo!");
+                    }
+                </script>
+            </div>
+
+        </section>
+        <section>
+            <h2>Reação e Interação: Eventos</h2>
+            <div>
+                <h3>Evento:</h3>
+                <h4>Uma ação que ocorre na página
+                    (clique, pressionar tecla, passar o mouse, carregar a página).</h4>
+                <h3>Event Listener</h3>
+                <h4>Um "ouvinte" que é anexado a um elemento para esperar por um evento específico.</h4>
+                <h3>Handler</h3>
+                <h4>A função JavaScript que é executada quando o evento é disparado.
+                    (Exemplo:addEventlistener)</h4>
+            </div>
+            <div id="exevent">
+                <h2>Exemplo de evento</h2>
+                <img id="Ishowspeed" src="../img/Ishowspeed.jpg">
+            </div>
+        </section>
+        <section>
+            <h4>O JavaScript é, portanto, o cérebro da aplicação web.
+                Ele transforma a estrutura do HTML (o esqueleto) e a aparência do CSS
+                (a pele) em uma experiência funcional e envolvente,
+                manipulando tudo em tempo real.</h4>
+        </section>
+    </main>
+    <footer>
+        &copy;2025 desenvolvido por Guilherme Gonçalves Todos os direitos reservado
+    </footer>
+    <script src="./jsPg.js"></script>
+
+</body>
+
+</html>

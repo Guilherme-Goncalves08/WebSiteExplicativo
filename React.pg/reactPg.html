@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./reactPg.css">
+    <title>Website explicativo</title>
+</head>
+
+<body>
+    <header>
+        <h1>Website explicativo</h1>
+        <a href="../index.html">Voltar</a>
+    </header>
+    <main>
+        <section>
+            <h2>REACT</h2>
+            <div>
+                <h4>
+                    O React é uma biblioteca JavaScript
+                    (e não um framework ou uma linguagem)
+                    desenvolvida pelo Facebook para a construção de interfaces de usuário (UI).
+                </h4>
+            </div>
+            <div>
+                <h3>Componetização</h3>
+                <h4>A filosofia central do React. Em vez de construir páginas inteiras,
+                    você as divide em pequenos pedaços de código independentes
+                    e reutilizáveis chamados Componentes (ex: um botão, um menu de navegação, um cartão de produto).
+                </h4>
+            </div>
+            <div>
+                <h3>Declarativo</h3>
+                <h4>Você diz ao React o que a UI deve ser, em vez de dizer como mudar a UI. O React cuida da manipulação
+                    do DOM.</h4>
+            </div>
+            <div>
+                <h3>Fluxo de Dados Unidirecional</h3>
+                <h4>Os dados fluem de componentes pais para componentes filhos,
+                    o que torna o estado da aplicação mais previsível e fácil de depurar.</h4>
+            </div>
+        </section>
+        <section>
+            <h2>Conceitos Fundamentais</h2>
+            <div>
+                <h3>JSX</h3>
+                <h4>O JSX é uma extensão de sintaxe que permite escrever HTML dentro do JavaScript.
+                    Ele combina a lógica de programação do JS com a estrutura visual do HTML,
+                    tornando o código do componente mais intuitivo de ler.</h4>
+                <br>
+                <h4>const elemento = &lt;h1>Olá mundo!&lt;/h1></h4>
+                <br>
+                <h4>OBS: O navegador não entende JSX diretamente.
+                    Ferramentas de build (como o Babel) traduzem o JSX para chamadas de função
+                    JavaScript puras antes que o código chegue ao navegador.</h4>
+            </div>
+            <div>
+                <h3>Virtual DOM</h3>
+                <h4>Otimização: Em vez de manipular o DOM real diretamente (que é lento),
+                    o React cria uma cópia leve na memória (o Virtual DOM).</h4>
+                <h4>Comparação (Diffing): Quando o estado de um componente muda,
+                    o React não atualiza a tela imediatamente.
+                    Ele compara o Virtual DOM antigo com o novo Virtual DOM.</h4>
+                <h4>Atualização Eficiente: O React só aplica as mudanças mínimas e necessárias no DOM real,
+                    resultando em uma performance muito mais rápida e suave,
+                    especialmente em aplicações complexas e dinâmicas.</h4>
+            </div>
+        </section>
+        <section>
+            <h2>Gerenciamento de Dados: Props e State</h2>
+            <div>
+                <h3>Props</h3>
+                <h4>Dados que são passados de um componente pai para um componente filho.
+                    Elas são imutáveis (o componente filho não pode mudá-las).</h4>
+                <h4>O fluxo de dados é de cima para baixo (Pai -> Filho)</h4>
+                <h4>Ex: function Card(props)</h4>
+
+                <h3>State</h3>
+                <h4>Dados que são gerenciados internamente por um componente.
+                    O estado define como o componente deve ser renderizado e é mutável (pode mudar ao longo do tempo).
+                </h4>
+                <h4>O fluxo de dados é gerenciado internamente </h4>
+                <h4>Ex: Hooks(UseState)</h4>
+
+            </div>
+        </section>
+        <section>
+            <h2>Ciclo de Vida e Hooks</h2>
+            <h4>Todo componente React passa por fases: Montagem, Atualização e Desmontagem.
+                Os Hooks são a forma moderna de acessar e intervir nessas fases em componentes funcionais.</h4>
+            <div>
+                <h3>Hook</h3>
+                <h4>O useEffect é o Hook mais importante para o ciclo de vida.
+                    Ele permite que você execute "efeitos colaterais"
+                    (operações que afetam o mundo externo, fora da renderização,
+                    como requisições de API ou manipulação manual do DOM).</h4>
+
+                <h3>Montagem</h3>
+                <h4>O useEffect é executado apenas uma vez após a primeira renderização
+                    (passando um array de dependências vazio []).
+                    Ideal para buscar dados iniciais de uma API.</h4>
+
+                <h3>Atualização</h3>
+                <h4>O useEffect é executado toda vez que uma variável
+                    específica no array de dependências muda. (Ex: [props.id]).</h4>
+
+                <h3>Desmontagem</h3>
+                <h4>O useEffect retorna uma função de limpeza.
+                    Essa função é executada antes que o componente seja removido da tela.
+                    Ideal para limpar timers ou ouvintes de eventos.</h4>
+            </div>
+        </section>
+        <section>
+            <h4>O React permite que desenvolvedores construam interfaces complexas 
+                e com alta performance de forma modular e escalável,
+                 abstraindo a tediosa manipulação direta do DOM e centralizando-se no estado da aplicação.</h4>
+        </section>
+    </main>
+    <footer>
+        &copy;2025 desenvolvido por Guilherme Gonçalves Todos os direitos reservado
+    </footer>
+</body>
+
+</html>
