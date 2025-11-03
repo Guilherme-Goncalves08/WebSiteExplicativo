@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./cssPg.css">
+    <title>Website explicativo</title>
+</head>
+
+<body>
+    <header>
+        <h1>Website explicativo</h1>
+        <a href="../index.html">Voltar</a>
+    </header>
+    <main>
+        <section>
+            <div>
+                <h2>CSS</h2>
+                <h4>O CSS é a linguagem utilizada para estilizar o html.
+                    Ele que vai "dar a vida" ao seu site
+                </h4>
+            </div>
+        </section>
+        <section>
+            <h2>Conceito</h2>
+            <div>
+                <h3>Estilização</h3>
+                <h4>Controla a aparência visual de cada elemento HTML:
+                    cores, fontes, tamanhos, espaçamentos, sombras, e animações.</h4>
+            </div>
+            <div>
+                <h3>Cascata</h3>
+                <h4>Refere-se à forma como o CSS resolve conflitos de estilos.
+                    Se houver duas regras aplicando cores diferentes ao mesmo elemento,
+                    a "cascata" determina qual regra tem prioridade.</h4>
+            </div>
+            <div>
+                <h3>Separação de Preocupações</h3>
+                <h4>É a prática de manter a estrutura (HTML) e a apresentação (CSS)
+                    em arquivos separados, tornando o código mais limpo, fácil de manter e reutilizável.</h4>
+            </div>
+        </section>
+        <section>
+            <h2>Sintaxe CSS: A Regra de Estilo</h2>
+            <div>
+                <h4>Uma regra CSS é a unidade fundamental da linguagem e é composta por três partes principais:
+                    Seletor{Propriedes:Valor}</h4>
+                <ul>Seletor: Identifica quais elementos HTML receberão o estilo.</ul>
+                <ul>Propriedade: O aspecto do elemento que você deseja mudar (ex: color, font-size, background).</ul>
+                <ul>Valor: Define como essa propriedade deve ser alterada (ex: blue, 20px, red).</ul>,
+                <br>
+                <h4>
+                    h1 {
+                    color: navy; /* Propriedade: cor do texto, Valor: azul marinho */
+                    <br>
+                    font-size: 32px; /* Propriedade: tamanho da fonte, Valor: 32 pixels */
+                    }
+                </h4>
+            </div>
+        </section>
+        <section>
+            <h2>Tipos de seletores</h2>
+            <div>
+                <ul>Tag: p, h2, a (Todos os elementos que correspondem àquela tag HTML.)</ul>
+                <ul>Classe: .minha-classe (Todos os elementos que possuem o atributo class="minha-classe")</ul>
+                <ul>Id: .meu-id (O único elemento que possui o atributo id="meu-id" na página.)</ul>
+                <ul>Universal: * (Seleciona todos os elementos do documento HTML)</ul>
+                <ul>Atributo: [type="submit"] (Seleciona elementos com um atributo e valor específicos.)</ul>
+            </div>
+        </section>
+        <section>
+            <h2>O Box Model</h2>
+            <div>
+                <h4>O Box Model é o conceito mais importante para entender o layout em CSS.
+                    Todo elemento HTML é tratado como uma caixa retangular pelo navegador.
+                    Essa caixa é composta por quatro camadas empilhadas:</h4>
+                <ul>Content: width, height(O conteúdo real -texto, imagem-)</ul>
+                <ul>Padding: Espaço interno entre o Conteúdo e a Borda</ul>
+                <ul>Border: A linha que envolve o padding e o content</ul>
+                <ul>Margin: Espaço externo que separa a caixa de outros elementos vizinhos</ul>
+            </div>
+        </section>
+        <section>
+            <h4>Em resumo, o CSS transforma o conteúdo puro do HTML em uma experiência visual
+                atraente e funcional, controlando desde o espaçamento microscopicamente até a
+                organização macroscópica da página em diferentes dispositivos.</h4>
+        </section>
+    </main>
+    <footer>
+        &copy;2025 desenvolvido por Guilherme Gonçalves Todos os direitos reservado
+    </footer>
+</body>
+
+</html>

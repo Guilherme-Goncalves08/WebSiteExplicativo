@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./nodejsPg.css">
+    <title>Website explicativo</title>
+</head>
+
+<body>
+    <header>
+        <h1>Website explicativo</h1>
+        <a href="../index.html">Voltar</a>
+    </header>
+    <main>
+        <section>
+            <h2>NodeJS</h2>
+            <div>
+                <h4>O Node.js não é uma biblioteca, nem um framework, e nem uma linguagem.
+                    É um Ambiente de Execução (Runtime Environment) que permite que o código JavaScript
+                    seja executado no lado do servidor (Backend) ou em qualquer lugar fora do navegador.</h4>
+            </div>
+            <div>
+                <h3>Ambiente de execução</h3>
+                <h4>O Node.js incorpora o Motor V8 do Google Chrome
+                    (o mesmo que executa o JS no seu navegador)
+                    em um ambiente independente, possibilitando a execução de arquivos .js
+                    diretamente no seu sistema operacional.</h4>
+
+                <h3>Backend</h3>
+                <h4>Sua principal aplicação é construir a lógica de negócios,
+                    APIs (Application Programming Interfaces),
+                    e lidar com bancos de dados e sistemas de arquivos, tudo isso em JavaScript.</h4>
+
+                <h3>FullStack</h3>
+                <h4>Permite que o desenvolvedor use apenas uma linguagem
+                    (JavaScript) tanto para o Frontend (React, Vue,
+                    Angular) quanto para o Backend (Node.js).</h4>
+
+
+            </div>
+        </section>
+        <section>
+            <h2>Assincronismo e o Event Loop</h2>
+            <div>
+                <h3>Single Thread</h3>
+                <h4>Ao contrário de muitas linguagens de backend que
+                    usam múltiplas threads para cada nova requisição,
+                    o Node.js opera em uma única thread principal.</h4>
+            </div>
+            <div>
+                <h3>E/S Não-Bloqueante</h3>
+                <h4>O segredo do Node.js é não esperar por operações
+                    lentas (como ler um arquivo do disco, acessar um banco de dados,
+                    ou fazer uma requisição externa):</h4>
+                <h4>
+                    <li>Quando uma requisição lenta chega, a thread principal
+                        a delega para o sistema (através da biblioteca libuv em C++).</li>
+                    <li>A thread principal não espera (Non-Blocking) e
+                        imediatamente continua processando as próximas requisições.</li>
+                    <li>Quando a operação lenta é concluída, ela envia um sinal.</li>
+                </h4>
+            </div>
+            <div>
+                <h3>Event Loop</h3>
+                <h4>O Event Loop é o mecanismo fundamental que orquestra esse fluxo:</h4>
+                <h4>
+                    <li>É um loop infinito que monitora a Pilha de Chamadas
+                        (Call Stack) e as Filas de Tarefas (Task Queues).</li>
+                    <li>Se a Call Stack está vazia, o Event Loop puxa a próxima
+                        tarefa da fila e a coloca na Call Stack para ser executada.</li>
+                    <li>Isso garante que a thread principal do Node.js nunca fique ociosa esperando,
+                        maximizando a taxa de transferência e a escalabilidade.</li>
+                </h4>
+                <h4>Consequência: O Node.js é perfeito para aplicações com
+                    muitas operações de entrada e saída (I/O Bound),
+                    como APIs e serviços de tempo real (chat, streaming).
+                    Ele não é ideal para operações de cálculo pesado (CPU Bound),
+                    pois isso bloquearia a única thread principal.</h4>
+            </div>
+        </section>
+        <section>
+            <h2>NPM e Pacotes</h2>
+            <div>
+                <h3>NPM</h3>
+                <h4>
+                    <li>É o gerenciador de pacotes oficial do Node.js.</li>
+                    <li>É também o maior repositório de software de código aberto do mundo,
+                        contendo milhões de módulos e bibliotecas reutilizáveis.</li>
+                    <li>É a ferramenta de linha de comando (npm install) usada para adicionar,
+                        remover e gerenciar dependências de um projeto.</li>
+                </h4>
+            </div>
+            <div>
+                <h2>Pacotes e package.json</h2>
+                <h3>Pacotes</h3>
+                <h4>Uma biblioteca ou código reutilizável
+                    publicado no NPM (ex: express, lodash, axios).</h4>
+                <h3>package.json</h3>
+                <h4>Um arquivo JSON obrigatório que armazena os metadados do seu projeto Node.js,
+                    incluindo o nome, a versão e, o mais importante,
+                    a lista de todas as dependências que ele utiliza.</h4>
+
+                <h3>node_modules</h3>
+                <h4>A pasta onde todos os pacotes instalados (npm install)
+                    são armazenados localmente para o seu projeto.</h4>
+            </div>
+        </section>
+        <section>
+            <h2>Desenvolvimento Backend</h2>
+            <div>
+                <h3>Criação de APIs</h3>
+                <h4>Usado para criar APIs RESTful e GraphQL,
+                    que se comunicam com o frontend e com bancos de dados.</h4>
+                <h4>Ferramentas comuns são Express.js, Koa, NestJS.</h4>
+
+                <h3>Servidores Web</h3>
+                <h4>Cria servidores HTTP rápidos e escaláveis para hospedar aplicações web.</h4>
+                <h4>Ferramentas comuns são Módulos nativos (http) ou o Express.js.</h4>
+
+                <h3>Aplicações em Tempo Real</h3>
+                <h4>Perfeito para serviços que exigem comunicação
+                    bidirecional de baixa latência, como chats ou jogos online.</h4>
+                <h4>Ferramentas comuns são Socket.io</h4>
+
+                <h3>Ferramentas de Build</h3>
+                <h4>Muitos frameworks e ferramentas de frontend
+                    (como Webpack, Babel, e o próprio React CLI) rodam usando Node.js.</h4>
+                <h4>Ferramentas comuns Gulp, Grunt, Webpack, Babel.</h4>
+            </div>
+        </section>
+        <section>
+            <h4>O Node.js, ao rodar JavaScript fora do navegador,
+                permite que desenvolvedores criem sistemas backend de alto desempenho,
+                escaláveis, e que se beneficiam de ter uma base
+                de código unificada (JavaScript) do início ao fim.</h4>
+        </section>
+    </main>
+    <footer>
+        &copy;2025 desenvolvido por Guilherme Gonçalves Todos os direitos reservado
+    </footer>
+</body>
+
+</html>
